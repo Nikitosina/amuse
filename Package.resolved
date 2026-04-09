@@ -1,0 +1,15 @@
+{
+  "originHash" : "cba007b748ca8b844013fa83e3123818b2c0271fe53c3505191f8a6d60ed3f9f",
+  "pins" : [
+    {
+      "identity" : "swifttui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rensbreur/SwiftTUI.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "537133031bc2b2731048d00748c69700e1b48185"
+      }
+    }
+  ],
+  "version" : 3
+}
